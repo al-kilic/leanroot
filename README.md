@@ -108,8 +108,8 @@ See [`examples/sample-report.md`](examples/sample-report.md) for a complete samp
 |---|---|
 | **[skills.sh](https://skills.sh/al-kilic/leanroot)** | `npx skills add al-kilic/leanroot` |
 | **Claude Code Plugin** | `/plugin marketplace add al-kilic/leanroot` then `/plugin install leanroot@leanroot-marketplace` |
-| **Cursor** | `/add-plugin leanroot` (or `npx skills add al-kilic/leanroot`) |
-| **OpenAI Codex** | `/plugins` -> install from `al-kilic/leanroot` (or `npx skills add al-kilic/leanroot`) |
+| **Cursor** | `npx skills add al-kilic/leanroot` (not yet in the Cursor marketplace) |
+| **OpenAI Codex** | `npx skills add al-kilic/leanroot` (not yet in the Codex plugin directory) |
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/leanroot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/leanroot` |
 
