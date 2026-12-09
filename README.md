@@ -113,7 +113,7 @@ See [`examples/sample-report.md`](examples/sample-report.md) for a complete samp
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/leanroot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/leanroot` |
 
-_The skills.sh command is tested, and the Claude Code plugin passes `claude plugin validate`. The Cursor, Codex, Antigravity, and Gemini CLI commands follow each tool's documented plugin format but are not yet verified end to end. Open an issue if one fails._
+_Tested on 2026-12-09 by installing from GitHub: `npx skills add`, the Claude Code plugin (`/plugin marketplace add` + `/plugin install`), and Antigravity (`agy plugin install`). Gemini CLI, Cursor, and Codex are not tested yet because those tools were not available to the author; the Gemini command follows its documented extension format. Open an issue if one fails._
 | **Manual Clone** | `git clone https://github.com/al-kilic/leanroot.git && ln -s "$PWD/leanroot/skills/leanroot" ~/.claude/skills/leanroot` |
 
 ---
