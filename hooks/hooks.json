@@ -1,0 +1,27 @@
+{
+  "description": "Leanroot PreToolUse guardrails: cap browser screenshots at scale 0.5 and prevent full-DOM accessibility tree dumps.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "mcp__claude-in-chrome__computer|mcp__claude-in-chrome__browser_batch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/leanroot/hooks/cap-screenshot.py\"",
+            "timeout": 5
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__claude-in-chrome__read_page",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/skills/leanroot/hooks/cap-read-page.py\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}

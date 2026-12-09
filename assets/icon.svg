@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Leanroot icon">
+  <rect x="6" y="6" width="116" height="116" rx="24" fill="#0b1116" stroke="#1e293b" stroke-width="3"/>
+  <rect x="28" y="30" width="74" height="10" rx="3.5" fill="#475569"/>
+  <rect x="68" y="30" width="34" height="10" rx="3.5" fill="#f59e0b"/>
+  <rect x="28" y="48" width="64" height="10" rx="3.5" fill="#475569"/>
+  <rect x="58" y="48" width="34" height="10" rx="3.5" fill="#f59e0b"/>
+  <rect x="28" y="66" width="80" height="10" rx="3.5" fill="#475569"/>
+  <rect x="64" y="66" width="44" height="10" rx="3.5" fill="#f59e0b"/>
+  <line x1="28" y1="84" x2="106" y2="84" stroke="#334155" stroke-width="2" stroke-dasharray="4 4"/>
+  <rect x="28" y="92" width="42" height="12" rx="4" fill="#14b8a6"/>
+  <circle cx="80" cy="98" r="4.5" fill="#2dd4bf"/>
+</svg>

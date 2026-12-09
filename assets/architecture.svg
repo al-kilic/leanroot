@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 250" width="880" height="250" role="img" aria-label="Leanroot workflow: Measure local transcripts, enforce hooks and browser subagent, verify diff">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --muted: #475569;
+      --accent: #0d9488;
+      --accent-bg: #f0fdfa;
+      --accent-border: #99f6e4;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --panel: #111922;
+        --border: #334155;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --accent: #2dd4bf;
+        --accent-bg: #042f2e;
+        --accent-border: #115e59;
+      }
+    }
+    .h { font: 700 13px/1.2 system-ui, -apple-system, sans-serif; fill: var(--ink); letter-spacing: 0.02em; }
+    .t { font: 400 12.5px/1.35 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+    .m { font: 500 12px/1.35 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); }
+    .ma { font: 600 12px/1.35 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--accent); }
+  </style>
+
+  <rect x="1" y="1" width="878" height="248" rx="12" fill="var(--bg)" stroke="var(--border)"/>
+
+  <!-- Step 1 -->
+  <rect x="24" y="28" width="256" height="194" rx="10" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="40" y="54" class="ma">1. MEASURE LOCALLY</text>
+  <text x="40" y="78" class="m">scripts/usage_report.py</text>
+  <text x="40" y="104" class="t">Reads local transcripts:</text>
+  <text x="40" y="124" class="t">- Claude Code, Antigravity</text>
+  <text x="40" y="142" class="t">- Gemini CLI, Codex CLI</text>
+  <text x="40" y="166" class="t">Flags idle/broken MCP servers,</text>
+  <text x="40" y="184" class="t">screenshots, cache hit %, and</text>
+  <text x="40" y="202" class="t">unused always-on skills.</text>
+
+  <!-- Arrow 1 -->
+  <path d="M286 125 L 306 125" stroke="var(--accent)" stroke-width="2" fill="none"/>
+  <polygon points="306,121 314,125 306,129" fill="var(--accent)"/>
+
+  <!-- Step 2 -->
+  <rect x="320" y="28" width="256" height="194" rx="10" fill="var(--accent-bg)" stroke="var(--accent-border)"/>
+  <text x="336" y="54" class="ma">2. CUT &amp; GUARD</text>
+  <text x="336" y="78" class="m">SKILL.md + hooks + subagent</text>
+  <text x="336" y="104" class="t">- cap-screenshot.py (scale 0.5)</text>
+  <text x="336" y="124" class="t">- cap-read-page.py (depth 5)</text>
+  <text x="336" y="144" class="t">- agents/browser.md (text-only</text>
+  <text x="336" y="162" class="t">  subagent; images expire)</text>
+  <text x="336" y="184" class="t">- Disable 0-call MCP servers</text>
+  <text x="336" y="202" class="t">- Route skills via Taproot</text>
+
+  <!-- Arrow 2 -->
+  <path d="M582 125 L 602 125" stroke="var(--accent)" stroke-width="2" fill="none"/>
+  <polygon points="602,121 610,125 602,129" fill="var(--accent)"/>
+
+  <!-- Step 3 -->
+  <rect x="616" y="28" width="240" height="194" rx="10" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="632" y="54" class="ma">3. VERIFY DIFF</text>
+  <text x="632" y="78" class="m">--save / --diff / --html</text>
+  <text x="632" y="104" class="t">Compare snapshots over time:</text>
+  <text x="632" y="128" class="m">MCP servers:   13 -&gt; 5</text>
+  <text x="632" y="148" class="m">Broken MCP:     1 -&gt; 0</text>
+  <text x="632" y="168" class="m">Listed skills: 76 -&gt; 25</text>
+  <text x="632" y="194" class="t">Export self-contained HTML</text>
+  <text x="632" y="210" class="t">dashboards with 0 deps.</text>
+</svg>

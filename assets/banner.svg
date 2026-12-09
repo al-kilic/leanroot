@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" width="920" height="250" role="img" aria-label="Leanroot: measure and cut token, latency, and context waste in coding agents">
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="var(--grid-dot)"/>
+    </pattern>
+  </defs>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --border: #d5e0e8;
+      --grid-dot: #d5e0e8;
+      --ink: #0f172a;
+      --muted: #475569;
+      --faint: #cbd5e1;
+      --accent: #0d9488;
+      --accent-bright: #14b8a6;
+      --warn: #d97706;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --card: #111922;
+        --border: #1e293b;
+        --grid-dot: #1e293b;
+        --ink: #f8fafc;
+        --muted: #94a3b8;
+        --faint: #334155;
+        --accent: #14b8a6;
+        --accent-bright: #2dd4bf;
+        --warn: #f59e0b;
+      }
+    }
+    .eyebrow { font: 600 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--accent); letter-spacing: 0.08em; }
+    .title { font: 800 42px/1.05 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--ink); letter-spacing: -0.035em; }
+    .sub { font: 400 16.5px/1.45 system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: var(--muted); }
+    .stat-v { font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--ink); }
+    .stat-va { font: 700 15px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--accent); }
+    .stat-k { font: 500 11px/1 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+    .lbl-mini { font: 600 10px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--muted); }
+  </style>
+
+  <rect x="1" y="1" width="918" height="248" rx="16" fill="var(--bg)" stroke="var(--border)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="916" height="246" rx="15" fill="url(#grid)" opacity="0.7"/>
+
+  <!-- Left geometric signal-vs-waste card -->
+  <g transform="translate(42, 37)">
+    <rect x="0" y="0" width="196" height="176" rx="14" fill="var(--card)" stroke="var(--border)" stroke-width="1.25"/>
+    <text x="18" y="26" class="lbl-mini">BEFORE (UNMEASURED)</text>
+
+    <rect x="18" y="36" width="154" height="14" rx="4" fill="var(--faint)"/>
+    <rect x="102" y="36" width="70" height="14" rx="4" fill="var(--warn)" opacity="0.85"/>
+
+    <rect x="18" y="58" width="136" height="14" rx="4" fill="var(--faint)"/>
+    <rect x="82" y="58" width="72" height="14" rx="4" fill="var(--warn)" opacity="0.85"/>
+
+    <rect x="18" y="80" width="162" height="14" rx="4" fill="var(--faint)"/>
+    <rect x="86" y="80" width="94" height="14" rx="4" fill="var(--warn)" opacity="0.85"/>
+
+    <line x1="18" y1="110" x2="178" y2="110" stroke="var(--border)" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+    <text x="18" y="129" class="lbl-mini">AFTER LEANROOT</text>
+    <rect x="18" y="139" width="76" height="18" rx="5" fill="var(--accent)"/>
+    <circle cx="108" cy="148" r="5" fill="var(--accent-bright)"/>
+  </g>
+
+  <!-- Copy -->
+  <text x="272" y="54" class="eyebrow">AGENT EFFICIENCY &amp; TRANSCRIPT DIAGNOSTICS</text>
+  <text x="270" y="96" class="title">Leanroot</text>
+  <text x="272" y="125" class="sub">Measure where your coding-agent tokens, startup time, and context actually</text>
+  <text x="272" y="147" class="sub">go from local transcripts, then cap screenshot, MCP, and skill waste.</text>
+
+  <!-- 4 crisp metric cards -->
+  <g transform="translate(272, 166)">
+    <rect x="0" y="0" width="146" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="14" y="21" class="stat-va">100% local</text>
+    <text x="14" y="38" class="stat-k">0 data leaves Mac/PC</text>
+
+    <rect x="156" y="0" width="144" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="170" y="21" class="stat-v">4 harnesses</text>
+    <text x="170" y="38" class="stat-k">Claude, Gemini, Codex</text>
+
+    <rect x="310" y="0" width="146" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="324" y="21" class="stat-v">0.5x shot cap</text>
+    <text x="324" y="38" class="stat-k">Hooks + browser agent</text>
+
+    <rect x="466" y="0" width="140" height="48" rx="8" fill="var(--card)" stroke="var(--border)"/>
+    <text x="480" y="21" class="stat-v">0 pip deps</text>
+    <text x="480" y="38" class="stat-k">Python 3.9+ stdlib</text>
+  </g>
+</svg>

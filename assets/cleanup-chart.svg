@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 276" width="920" height="276" role="img" aria-label="Measured 30-day cleanup results using Leanroot">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --panel: #f8fafc;
+      --border: #cbd5e1;
+      --ink: #0f172a;
+      --muted: #475569;
+      --before: #94a3b8;
+      --warn: #d97706;
+      --after: #0d9488;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b1116;
+        --panel: #111922;
+        --border: #334155;
+        --ink: #f1f5f9;
+        --muted: #94a3b8;
+        --before: #64748b;
+        --warn: #f59e0b;
+        --after: #14b8a6;
+      }
+    }
+    .h { font: 700 13px/1.2 system-ui, -apple-system, sans-serif; fill: var(--ink); letter-spacing: 0.02em; }
+    .sub { font: 400 12px/1.3 system-ui, -apple-system, sans-serif; fill: var(--muted); }
+    .lbl { font: 600 12.5px/1 system-ui, -apple-system, sans-serif; fill: var(--ink); }
+    .val { font: 500 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--muted); }
+    .vala { font: 700 11.5px/1 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: var(--after); }
+  </style>
+
+  <rect x="1" y="1" width="918" height="274" rx="12" fill="var(--bg)" stroke="var(--border)"/>
+  <text x="28" y="34" class="h">WHAT ONE REAL 30-DAY CLEANUP CUT (MEASURED ON LOCAL TRANSCRIPTS)</text>
+  <text x="28" y="52" class="sub">Guesses blamed installed skills; local logs showed idle/broken MCP servers and localhost screenshot loops were the real culprits.</text>
+
+  <!-- 2x2 grid of before/after cards -->
+  <!-- Card 1 -->
+  <rect x="24" y="68" width="426" height="86" rx="9" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="40" y="90" class="lbl">Active MCP servers in main project</text>
+  <rect x="40" y="102" width="234" height="12" rx="3" fill="var(--before)"/>
+  <text x="282" y="112" class="val">13 configured</text>
+  <rect x="40" y="122" width="90" height="12" rx="3" fill="var(--after)"/>
+  <text x="138" y="132" class="vala">5 active (-62% schema load)</text>
+
+  <!-- Card 2 -->
+  <rect x="470" y="68" width="426" height="86" rx="9" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="486" y="90" class="lbl">Session startup stall from failing MCP server</text>
+  <rect x="486" y="102" width="240" height="12" rx="3" fill="var(--warn)"/>
+  <text x="734" y="112" class="val">~30 s every start</text>
+  <rect x="486" y="122" width="6" height="12" rx="2" fill="var(--after)"/>
+  <text x="500" y="132" class="vala">0 s (disabled broken server)</text>
+
+  <!-- Card 3 -->
+  <rect x="24" y="168" width="426" height="86" rx="9" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="40" y="190" class="lbl">Always-on listed skills in second harness</text>
+  <rect x="40" y="202" width="228" height="12" rx="3" fill="var(--before)"/>
+  <text x="276" y="212" class="val">76 skills listed</text>
+  <rect x="40" y="222" width="75" height="12" rx="3" fill="var(--after)"/>
+  <text x="123" y="232" class="vala">25 skills (-67%, pruned dead pack)</text>
+
+  <!-- Card 4 -->
+  <rect x="470" y="168" width="426" height="86" rx="9" fill="var(--panel)" stroke="var(--border)"/>
+  <text x="486" y="190" class="lbl">13 three.js skills bundled into 1 index skill</text>
+  <rect x="486" y="202" width="236" height="12" rx="3" fill="var(--before)"/>
+  <text x="730" y="212" class="val">~950 listing tok</text>
+  <rect x="486" y="222" width="16" height="12" rx="3" fill="var(--after)"/>
+  <text x="510" y="232" class="vala">~60 listing tok (-94%)</text>
+</svg>

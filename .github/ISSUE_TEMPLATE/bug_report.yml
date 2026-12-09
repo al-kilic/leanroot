@@ -1,0 +1,33 @@
+name: Bug Report
+description: Report transcript parsing bugs, hook issues, or HTML/diff output errors.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: env
+    attributes:
+      label: Python Version & OS
+      placeholder: "Python 3.12, macOS 15"
+    validations:
+      required: true
+  - type: dropdown
+    id: harness
+    attributes:
+      label: Agent Harness
+      multiple: true
+      options:
+        - Claude Code
+        - Google Antigravity
+        - Gemini CLI
+        - OpenAI Codex CLI
+        - Cursor / Other
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to Reproduce & Redacted Output
+      description: Paste command flags and error trace (do not include private session content).
+      render: shell
+    validations:
+      required: true

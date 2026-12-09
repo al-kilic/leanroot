@@ -1,0 +1,31 @@
+{
+  "name": "leanroot",
+  "version": "0.1.0",
+  "description": "Measure and cut token, latency, and context waste in coding agents with local transcript diagnostics.",
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/leanroot",
+  "repository": "https://github.com/al-kilic/leanroot",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": ["agent-skills", "context", "tokens", "mcp", "codex"],
+  "interface": {
+    "displayName": "Leanroot",
+    "shortDescription": "Cut token, latency, and context waste in coding agents",
+    "longDescription": "Audit local Claude Code, Antigravity, Gemini CLI, and Codex transcripts for idle or broken MCP servers, screenshot bloat, cache misses, and unused always-on skills.",
+    "developerName": "Alan Kilic",
+    "category": "Developer Tools",
+    "capabilities": ["Interactive", "Read"],
+    "defaultPrompt": [
+      "Run a 30-day Leanroot usage report on my local sessions",
+      "My coding agent sessions feel slow, run leanroot"
+    ],
+    "websiteURL": "https://github.com/al-kilic/leanroot",
+    "brandColor": "#14B8A6",
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.png",
+    "screenshots": []
+  }
+}

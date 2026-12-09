@@ -1,0 +1,19 @@
+name: Feature Request
+description: Propose support for a new agent transcript format, hook guardrail, or waste metric.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Waste Signal or Friction
+      description: What token, latency, or context waste would this help measure or cut?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should it work using only the Python 3.9+ standard library?
+    validations:
+      required: true

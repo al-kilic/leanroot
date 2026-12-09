@@ -1,0 +1,14 @@
+{
+  "name": "leanroot-marketplace",
+  "owner": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "plugins": [
+    {
+      "name": "leanroot",
+      "source": "./",
+      "description": "Measure and cut token, latency, and context waste in coding agents with local transcript diagnostics."
+    }
+  ]
+}

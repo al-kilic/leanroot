@@ -1,0 +1,15 @@
+{
+  "name": "leanroot",
+  "version": "0.1.0",
+  "skills": "skills",
+  "logo": "assets/icon.png",
+  "description": "Measure and cut token, latency, and context waste in coding agents with local transcript diagnostics.",
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/leanroot",
+  "repository": "https://github.com/al-kilic/leanroot",
+  "license": "MIT",
+  "keywords": ["agent-skills", "context", "tokens", "mcp", "cursor"]
+}

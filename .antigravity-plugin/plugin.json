@@ -1,0 +1,21 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "leanroot",
+  "displayName": "Leanroot",
+  "version": "0.1.0",
+  "logo": "assets/icon.png",
+  "description": "Measure and cut token, latency, and context waste in coding agents with local transcript diagnostics.",
+  "suggestedPrompts": [
+    "Run a 30-day Leanroot usage report on my local sessions",
+    "My agent sessions feel slow and expensive, run leanroot"
+  ],
+  "category": ["Developer Tools"],
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/leanroot",
+  "repository": "https://github.com/al-kilic/leanroot",
+  "license": "MIT",
+  "keywords": ["agent-skills", "context", "tokens", "mcp"]
+}

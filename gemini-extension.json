@@ -1,0 +1,5 @@
+{
+  "name": "leanroot",
+  "description": "Measure and cut token, latency, and context waste in coding agents with local transcript diagnostics.",
+  "version": "0.1.0"
+}

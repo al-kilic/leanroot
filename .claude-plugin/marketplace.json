@@ -1,0 +1,35 @@
+{
+  "$schema": "https://code.claude.com/schemas/marketplace.json",
+  "name": "leanroot-marketplace",
+  "description": "Token, latency, and context hygiene toolkit for AI coding agents.",
+  "metadata": {
+    "description": "Token, latency, and context hygiene toolkit for AI coding agents.",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "plugins": [
+    {
+      "name": "leanroot",
+      "source": "./",
+      "version": "0.1.0",
+      "description": "Measure and cut token, latency, and context waste across MCP servers, browser screenshots, prompt cache, and skills.",
+      "author": {
+        "name": "Alan Kilic",
+        "url": "https://alankilic.com"
+      },
+      "homepage": "https://github.com/al-kilic/leanroot",
+      "repository": "https://github.com/al-kilic/leanroot",
+      "license": "MIT",
+      "keywords": [
+        "agent-skills",
+        "context",
+        "tokens",
+        "mcp",
+        "hooks"
+      ]
+    }
+  ]
+}

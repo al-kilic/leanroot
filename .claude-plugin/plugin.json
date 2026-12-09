@@ -1,0 +1,23 @@
+{
+  "name": "leanroot",
+  "description": "Cut token, latency, and context waste in AI coding agents: local 30-day transcript usage report, screenshot scale-cap hooks, and text-only browser subagent.",
+  "version": "0.1.0",
+  "icon": "assets/icon.png",
+  "author": {
+    "name": "Alan Kilic",
+    "url": "https://alankilic.com"
+  },
+  "homepage": "https://github.com/al-kilic/leanroot",
+  "repository": "https://github.com/al-kilic/leanroot",
+  "license": "MIT",
+  "skills": ["./skills"],
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "context",
+    "tokens",
+    "mcp",
+    "usage-report",
+    "hooks"
+  ]
+}

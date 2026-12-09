@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "Token, Latency & Context Hygiene",
+      "description": "Measure local coding-agent transcripts across Claude Code, Antigravity, Gemini CLI, and Codex, then cut screenshot, MCP, and skill bloat.",
+      "skills": [
+        "leanroot"
+      ]
+    }
+  ]
+}
