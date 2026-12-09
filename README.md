@@ -112,6 +112,8 @@ See [`examples/sample-report.md`](examples/sample-report.md) for a complete samp
 | **OpenAI Codex** | `/plugins` -> install from `al-kilic/leanroot` (or `npx skills add al-kilic/leanroot`) |
 | **Google Antigravity** | `agy plugin install https://github.com/al-kilic/leanroot` |
 | **Gemini CLI** | `gemini extensions install https://github.com/al-kilic/leanroot` |
+
+_The skills.sh command is tested, and the Claude Code plugin passes `claude plugin validate`. The Cursor, Codex, Antigravity, and Gemini CLI commands follow each tool's documented plugin format but are not yet verified end to end. Open an issue if one fails._
 | **Manual Clone** | `git clone https://github.com/al-kilic/leanroot.git && ln -s "$PWD/leanroot/skills/leanroot" ~/.claude/skills/leanroot` |
 
 ---
@@ -235,7 +237,7 @@ Use `ccusage` for billing totals; use **Leanroot** to find and cut what burned t
 
 ## Sibling Project: Taproot
 
-Leanroot covers operational habits, screenshots, and MCP bloat. If `usage_report.py` shows dozens of unused always-on skills taxing every turn (or hitting Claude Code's 1% skill-listing truncation cap), [**Taproot**](https://github.com/al-kilic/taproot) (`npx taproot-skills hide --hint ~/.claude/CLAUDE.md`) puts one ~90-token router skill in front of all of them with `< 50 ms` local BM25 search.
+Leanroot covers operational habits, screenshots, and MCP bloat. If `usage_report.py` shows dozens of unused always-on skills taxing every turn (or hitting Claude Code's 1% skill-listing truncation cap), [**Taproot**](https://github.com/al-kilic/taproot) (start with the read-only `npx taproot-skills doctor`; `hide` edits your skill files, so preview it with `--dry-run` first) puts one ~90-token router skill in front of all of them with `< 50 ms` local BM25 search.
 
 ---
 
